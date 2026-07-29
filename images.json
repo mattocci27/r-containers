@@ -1,6 +1,6 @@
 {
   "owner": "mattocci",
-  "version": "4.6.0",
+  "version": "4.6.1",
   "cranRepo": "https://packagemanager.posit.co/cran/__linux__/noble/2026-04-15",
   "rcppRepo": "https://rcppcore.r-universe.dev",
   "ctanRepo": "https://texlive.info/tlnet-archive/2026/04/15/tlnet",
@@ -11,6 +11,8 @@
       "baseImage": "rocker/rstudio:{version}",
       "radian": true,
       "radianVer": "0.6.15",
+      "arf": true,
+      "arfVer": "0.4.4",
       "vscodeRenv": true,
       "systemPackages": [
         "libcairo2-dev",
@@ -48,7 +50,7 @@
       "baseImage": "mattocci/radian:{version}_{arch}",
       "tinytex": true,
       "quarto": true,
-      "quartoVer": {"amd64": "1.9.37", "arm64": "1.9.37"},
+      "quartoVer": {"amd64": "1.10.18", "arm64": "1.10.18"},
       "systemPackages": [
         "libnode-dev",
         "libudunits2-dev",
@@ -87,7 +89,7 @@
       "name": "cmdstan-verse",
       "baseImage": "mattocci/radian-verse:{version}_{arch}",
       "cmdstan": true,
-      "cmdstanVer": "2.38.0",
+      "cmdstanVer": "2.39.0",
       "cmdstanrRef": "v0.9.0",
       "systemPackages": [
         "build-essential"
@@ -97,7 +99,7 @@
       "name": "cmdstan-zsh",
       "baseImage": "mattocci/radian-zsh:{version}_{arch}",
       "cmdstan": true,
-      "cmdstanVer": "2.38.0",
+      "cmdstanVer": "2.39.0",
       "cmdstanrRef": "v0.9.0",
       "systemPackages": [
         "build-essential"

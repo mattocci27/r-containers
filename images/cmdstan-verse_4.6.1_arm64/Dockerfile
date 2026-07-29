@@ -1,5 +1,5 @@
 # NOTE: THIS DOCKERFILE IS GENERATED VIA "update.py"
-ARG BASE_IMAGE=mattocci/radian-zsh:4.6.0_arm64
+ARG BASE_IMAGE=mattocci/radian-verse:4.6.1_arm64
 FROM ${BASE_IMAGE}
 USER root
 
@@ -30,7 +30,8 @@ RUN apt-get update -q -y \
 
 
 
-ENV CMDSTAN_VERSION=2.38.0
+
+ENV CMDSTAN_VERSION=2.39.0
 ENV CMDSTANR_REF=v0.9.0
 
 RUN R -e "remotes::install_github('stan-dev/cmdstanr@${CMDSTANR_REF}', upgrade = 'never')"

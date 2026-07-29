@@ -1,5 +1,5 @@
 # NOTE: THIS DOCKERFILE IS GENERATED VIA "update.py"
-ARG BASE_IMAGE=mattocci/radian:4.6.0_arm64
+ARG BASE_IMAGE=mattocci/radian:4.6.1_arm64
 FROM ${BASE_IMAGE}
 USER root
 
@@ -102,7 +102,7 @@ RUN R -e "tinytex::tlmgr_install( \
 USER root
 
 
-ENV QUARTO_VERSION=1.9.37
+ENV QUARTO_VERSION=1.10.18
 
 RUN quarto_arch="$(dpkg --print-architecture)" \
   && case "${quarto_arch}" in \
@@ -116,6 +116,7 @@ RUN quarto_arch="$(dpkg --print-architecture)" \
   && rm quarto.deb \
   && apt-get clean \
   && rm -rf /var/lib/apt/lists/*
+
 
 
 

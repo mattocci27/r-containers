@@ -1,5 +1,5 @@
 # NOTE: THIS DOCKERFILE IS GENERATED VIA "update.py"
-ARG BASE_IMAGE=mattocci/radian-verse:4.6.0_arm64
+ARG BASE_IMAGE=mattocci/radian-verse:4.6.1_arm64
 FROM ${BASE_IMAGE}
 USER root
 
@@ -12,6 +12,7 @@ ENV CTAN_REPO=https://texlive.info/tlnet-archive/2026/04/15/tlnet
 # Debug output to confirm TARGETPLATFORM (optional)
 ARG TARGETPLATFORM
 RUN echo "TARGETPLATFORM: ${TARGETPLATFORM}"
+
 
 
 

@@ -2,7 +2,14 @@
   "permissions": {
     "allow": [
       "Bash(git merge:*)",
-      "Bash(make update_bake:*)"
+      "Bash(make update_bake:*)",
+      "Bash(/bin/ls -la /Users/mattocci/ghq/github.com/mattocci27/r-containers)",
+      "Bash(/bin/ls .github/workflows/)",
+      "Bash(/bin/ls images/)",
+      "Bash(curl -fsSL https://api.github.com/repos/stan-dev/cmdstan/releases/latest)",
+      "Bash(curl -fsSL https://api.github.com/repos/stan-dev/cmdstanr/releases/latest)",
+      "Bash(curl -fsSL https://api.github.com/repos/quarto-dev/quarto-cli/releases/latest)",
+      "Bash(poetry run *)"
     ]
   }
 }

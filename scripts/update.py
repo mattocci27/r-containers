@@ -59,7 +59,7 @@ def main():
                 'systemPackages', 'installCRAN', 'installGithub',
                 'tinytex', 'quarto', 'quartoVer', 'updateLatex',
                 'zsh', 'cmdstan', 'cmdstanVer', 'bio', 'Rcpp',
-                'radian', 'radianVer', 'cmdstanrRef', 'vscodeRenv',
+                'radian', 'radianVer', 'arf', 'arfVer', 'cmdstanrRef', 'vscodeRenv',
                 'gpu', 'font', 'crossrefVer', 'pandocVer'
             ]
             for key in passthrough_keys:
