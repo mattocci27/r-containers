@@ -1,11 +1,11 @@
 # NOTE: THIS DOCKERFILE IS GENERATED VIA "update.py"
-ARG BASE_IMAGE=mattocci/radian:4.6.1_amd64
+ARG BASE_IMAGE=mattocci/radian:4.6.2_amd64
 FROM ${BASE_IMAGE}
 USER root
 
 
 ENV DEBIAN_FRONTEND=noninteractive
-ENV CRAN_REPO=https://packagemanager.posit.co/cran/__linux__/noble/2026-04-15
+ENV CRAN_REPO=https://packagemanager.posit.co/cran/2026-12-24/bin/linux/resolute-x86_64/4.6
 ENV RCPP_REPO=https://rcppcore.r-universe.dev
 ENV CTAN_REPO=https://texlive.info/tlnet-archive/2026/04/15/tlnet
 

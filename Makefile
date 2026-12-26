@@ -1,5 +1,5 @@
 .PHONY: all
-LATEST_TAG = 4.6.1
+LATEST_TAG = 4.6.2
 
 all: update update_bake compose push_docker
 

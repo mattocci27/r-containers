@@ -1,7 +1,10 @@
 {
   "owner": "mattocci",
-  "version": "4.6.1",
-  "cranRepo": "https://packagemanager.posit.co/cran/__linux__/noble/2026-04-15",
+  "version": "4.6.2",
+  "cranRepo": {
+    "amd64": "https://packagemanager.posit.co/cran/2026-12-24/bin/linux/resolute-x86_64/4.6",
+    "arm64": "https://packagemanager.posit.co/cran/2026-12-24/bin/linux/resolute-aarch64/4.6"
+  },
   "rcppRepo": "https://rcppcore.r-universe.dev",
   "ctanRepo": "https://texlive.info/tlnet-archive/2026/04/15/tlnet",
   "arches": ["amd64", "arm64"],

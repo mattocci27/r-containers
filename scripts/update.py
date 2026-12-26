@@ -39,7 +39,7 @@ def main():
                 'imageName': name,
                 'imageVer': f"{version}_{arch}",
                 'imageTag': f"{name}_{version}_{arch}",
-                'cranRepo': cran_repo,
+                'cranRepo': select_arch_value(cran_repo, arch),
                 'rcppRepo': rcpp_repo,
                 'ctanRepo': ctan_repo,
             }
